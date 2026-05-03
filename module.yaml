@@ -1,0 +1,15 @@
+nombre: mcp-generator
+version: 1.0.0
+descripcion: Generador de modulos MCP - Convierte proyectos Python en modulos MCP usando FastMCP
+tipo: mcp
+punto_de_entrada: server.py
+dependencias:
+  - click
+  - pyyaml
+  - fastmcp
+permisos:
+  - filesystem
+metadatos:
+  autor: MCP Generator Bot
+  categoria: Development
+  version_mcp: 1.0.0
