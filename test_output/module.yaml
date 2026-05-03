@@ -1,0 +1,9 @@
+dependencias:
+- fastmcp
+descripcion: Módulo MCP para MCP-Generator
+nombre: MCP-Generator
+permisos:
+- filesystem
+punto_de_entrada: server.py
+tipo: mcp
+version: 1.0.0

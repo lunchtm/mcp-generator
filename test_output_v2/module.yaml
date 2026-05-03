@@ -1,0 +1,10 @@
+dependencias:
+- fastmcp
+- pyyaml
+descripcion: Modulo MCP para Example-Module
+nombre: Example-Module
+permisos:
+- filesystem
+punto_de_entrada: server.py
+tipo: mcp
+version: 1.0.0
